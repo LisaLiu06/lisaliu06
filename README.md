@@ -14,3 +14,8 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+My name is Lisa Liu, and I'm a sophomore at Columbia studying Econ-Math with a minor in Computer Science! 
+
+
+
